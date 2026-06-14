@@ -1,0 +1,1 @@
+[package]\nname = "fast_ngram_tokenizer_rust"\nversion = "0.1.0"\nedition = "2021"\n\n[lib]\nname = "fast_ngram_tokenizer_rust"\ncrate-type = ["cdylib"]\n\n[dependencies]\npyo3 = { version = "0.23.0", features = ["extension-module"] }
